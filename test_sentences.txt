@@ -1,0 +1,35 @@
+# Test sentences - each line starting with # says what the next sentence tests.
+# 1) all words correct + capitals and punctuation must not matter
+Ana 3ayez a2ablak bokra 3ashan el MEETING!!
+# 2) all correct, English mixed in
+ok tamam, el deadline bokra w el quiz kaman
+# 3) variant kind 1: number vs letters (khalas, ghaly, habibi, ehna)
+khalas ya habibi ehna rayheen, el ahwa ghaly awy
+# 4) variant kind 2: ain/hamza as a vowel, apostrophe or q (aayez, a'ablak, qahwa)
+ana aayez a'ablak 3ashan nshrab qahwa
+# 5) variant kind 3: stretched / doubled letters
+tamaaaam ya3niiii awiiii ezzayak
+# 6) variant kind 4: u/o and final y/e/i (entu, awee, enti, 3adi)
+entu fein? 3adi enti gaya awee
+# 7) variant kind 5: dropped or changed inner vowels (3ayz, mesh, kda, bukra, kwyes)
+mesh 3ayz kda, bukra kwyes
+# 8) more combined variants (mish, 7abiiiby, aayz, ma3leesh-style stretching)
+mish 3arif ya 7abiiiby, howwa aayz eh
+# 9) unknown words with typos -> suggestions (wrong / missing letters)
+ana ta3bam awy w msh fahim el assigmnent
+# 10) typos -> suggestions, frequency decides the order (bokta -> bokra first)
+el meetimg bokta? lazen nro7 el gam3a
+# 11) words with no reasonable suggestion
+xqzt ana mesh fahem zzzvvv kjhgf
+# 12) numbers are skipped, the rest is checked
+el emte7an youm 3 el sa3a 10
+# 13) mix of correct, variant and unknown
+ezayak ya basha, 3amel eh? ana 5alast el projekt
+# 14) learning: these words gain frequency every time they are checked
+yalla yalla yalla bina
+# 15) punctuation like :) is ignored, hakalemak is too far from every word
+lol :) mashy, hakalemak ba3deen
+# 16) greetings
+sabah el 5eer, inshallah youm 7elw
+# 17) typos in English words that we mix in
+sorri, el presentatoin w el deadlin el weekemd
