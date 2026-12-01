@@ -1,0 +1,8 @@
+build/
+build-*/
+*.exe
+*.o
+arabizi
+CMakeLists.txt.user
+.DS_Store
+.vscode/
